@@ -4,16 +4,7 @@
 
 <html lang="zh-CN">
 <head>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-
-	<meta content="IE=edge" http-equiv="X-UA-Compatible">
-
-
-	<title>
-雪上加霜</title>
-
-
+	<title>雪上加霜 2017-10-19 </title>
 </head>
 
 <body>
@@ -145,9 +136,12 @@
 
 <div>
 
-<p style="text-align:justify">如何维持市场股价的稳定：<a target="_blank" href="https://www.baidu.com">test.txt</a></p>
+<p style="text-align:justify">链接：<a target="_blank" href="https://raw.githubusercontent.com/StockAdviser/StockAdvise/master/screenshot/keepstable/如何维持市场股价的稳定.png">如何维持市场股价的稳定</a></p>
 
 </div>
+
+
+
 
 
 
