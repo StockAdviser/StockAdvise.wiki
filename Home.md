@@ -2,10 +2,7 @@
 
 <!-- note -->
 
-<html lang="zh-CN">
-<head>
-	<title>雪上加霜 2017-10-19 </title>
-</head>
+# 雪上加霜 2017-10-19 
 
 <body>
 
